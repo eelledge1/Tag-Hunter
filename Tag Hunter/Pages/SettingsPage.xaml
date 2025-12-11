@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Tag_Hunter.Pages.SettingsPage"
+    Title="Settings"
+    Padding="20">
+
+    <VerticalStackLayout Spacing="20">
+
+        <Label Text="Settings" FontSize="24" FontAttributes="Bold" />
+
+        <StackLayout Orientation="Horizontal" VerticalOptions="Center">
+            <Label Text="Remove Ads:" VerticalOptions="Center" />
+            <Switch IsToggled="{Binding RemoveAds}" />
+        </StackLayout>
+
+        <Button Text="Reset Trip" Command="{Binding ResetTripCommand}" />
+
+        <Button
+            Text="Start New Trip"
+            Command="{Binding StartNewTripCommand}"
+            BackgroundColor="Crimson"
+            TextColor="White"
+            Padding="10"
+            Margin="20"
+            CornerRadius="10"/>
+
+    </VerticalStackLayout>
+</ContentPage>
